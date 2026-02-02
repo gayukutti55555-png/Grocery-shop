@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FreshMart</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f5f7f8;
+    }
+     .btn-main {
+      background: #12b8a6;
+      color: white;
+      border-radius: 20px;
+    }
+    .top-bar {
+      background-color: #dff5f3;
+      padding: 10px 20px;
+    }
+    /* Hover dropdown */
+.dropdown-hover:hover .dropdown-menu {
+  display: block;
+  animation: dropFade 0.4s ease;
+}
+
+/* Dropdown box */
+.custom-dropdown {
+  background: linear-gradient(135deg, #9efcff, #0fb9b1);
+  border-radius: 20px;
+  padding: 15px;
+  border: none;
+  min-width: 220px;
+}
+
+/* Dropdown items */
+.custom-dropdown .dropdown-item {
+  color: #000;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.custom-dropdown .dropdown-item:hover {
+  background: rgba(255,255,255,0.6);
+  transform: translateX(6px);
+}
+
+/* Animation */
+@keyframes dropFade {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+    .search-box {
+      max-width: 500px;
+    }
+    .login-btn {
+      background-color: #1cc5b7;
+      color: white;
+      border-radius: 12px;
+      padding: 6px 18px;
+      font-weight: 600;
+    }
+    .menu-bar {
+      border-top: 2px solid #1cc5b7;
+      border-bottom: 2px solid #1cc5b7;
+    }
+    .menu-bar a {
+      font-weight: 600;
+      color: #000;
+      margin-right: 30px;
+      text-decoration: none;
+    }
+    .btn-cart {
+      background: #0db9a6;
+      color: white;
+      border-radius: 20px;
+    }
+    .btn-cart:hover {
+      background: #0aa18f;
+      color: white;
+    }
+    .product-card img {
+      height: 150px;
+      object-fit: cover;
+    }
+    footer {
+      background: #111;
+      color: #bbb;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<div class="top-bar d-flex align-items-center justify-content-between">
+  
+  <!-- Logo -->
+  <div class="d-flex align-items-center gap-2">
+     <img src="https://cdn-icons-png.flaticon.com/512/3724/3724788.png" width="35">
+    <strong>FreshCart</strong>
+  </div>
+
+  <!-- Search -->
+  <input type="text" class="form-control search-box" placeholder="Search for products, brands and more...">
+
+  <!-- Icons -->
+  <div class="d-flex align-items-center gap-4">
+    <i class="bi bi-person fs-5"></i>
+    <div class="position-relative">
+      <i class="bi bi-cart fs-5"></i>
+      <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning">3</span>
+    </div>
+    <button class="btn login-btn">LOGIN</button>
+  </div>
+</div>
+
+<!-- Menu Bar -->
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-info bg-opacity-25 px-4">
+  
+
+  <div class="collapse navbar-collapse">
+    <ul class="navbar-nav mx-auto gap-4">
+
+      <li class="nav-item">
+        <a class="nav-link fw-bold" href="index.html">Home</a>
+      </li>
+
+      <!-- Dropdown -->
+      <li class="nav-item dropdown dropdown-hover">
+        <a class="nav-link fw-bold dropdown-toggle active"
+           href="Vegtable.html" role="button">
+          Vegetables
+        </a>
+
+        <ul class="dropdown-menu custom-dropdown">
+          <li><a class="dropdown-item" href="#">Vegetables</a></li>
+          <li><a class="dropdown-item" href="#">Fruits</a></li>
+          <li><a class="dropdown-item" href="#">Dairy items</a></li>
+          <li><a class="dropdown-item" href="#">Flour</a></li>
+          <li><a class="dropdown-item" href="#">Snacks</a></li>
+          <li><a class="dropdown-item" href="#">Chocolate</a></li>
+          <li><a class="dropdown-item" href="#">Coffee & Tea</a></li>
+          <li><a class="dropdown-item" href="#">Fresh Juice</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link fw-bold" href="contact.html">Contact</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link fw-bold" href="setteing.html">Settings</a>
+      </li>
+
+    </ul>
+
+    
+  </div>
+</nav>
+
+
+<!-- ================= PRODUCTS ================= -->
+<div class="container my-5">
+
+  <h5 class="fw-bold mb-3">Available Products</h5>
+
+  <div class="row g-4">
+    <!-- Product -->
+    <div class="col-md-3">
+      <div class="card product-card shadow-sm">
+        <img src="egg.jpg">
+        <div class="card-body text-center">
+          <h6>Eggs</h6>
+          <p class="text-muted">₹60 / dozen</p>
+          <button class="btn btn-cart w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card product-card shadow-sm">
+        <img src="milk.jpg">
+        <div class="card-body text-center">
+          <h6>Milk</h6>
+          <p class="text-muted">₹50 / litre</p>
+          <button class="btn btn-cart w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Suggested -->
+  <h5 class="fw-bold mt-5 mb-3">Suggested for you</h5>
+
+  <div class="row g-4">
+    <div class="col-md-3">
+      <div class="card product-card shadow-sm">
+        <img src="orange.jpg">
+        <div class="card-body text-center">
+          <h6>Orange</h6>
+          <p class="text-muted">₹80 / kg</p>
+          <button class="btn btn-cart w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card product-card shadow-sm">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+        <div class="card-body text-center">
+          <h6>Coffee</h6>
+          <p class="text-muted">₹120</p>
+          <button class="btn btn-cart w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+     <div class="col-md-3">
+      <div class="card product-card shadow-sm">
+        <img src="milk.jpg">
+        <div class="card-body text-center">
+          <h6>Milk</h6>
+          <p class="text-muted">₹80</p>
+          <button class="btn btn-cart w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card product-card shadow-sm">
+        <img src="sanack.jpg">
+        <div class="card-body text-center">
+          <h6>Snaks</h6>
+          <p class="text-muted">₹120</p>
+          <button class="btn btn-cart w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+ <div class="col-md-3">
+      <div class="card product-card shadow-sm">
+        <img src="flour.jpg">
+        <div class="card-body text-center">
+          <h6>Flour</h6>
+          <p class="text-muted">₹80 / kg</p>
+          <button class="btn btn-cart w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card product-card shadow-sm">
+        <img src="orange.jpg">
+        <div class="card-body text-center">
+          <h6>Orange</h6>
+          <p class="text-muted">₹120</p>
+          <button class="btn btn-cart w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+     <div class="col-md-3">
+      <div class="card product-card shadow-sm">
+        <img src="tomato.jpg">
+        <div class="card-body text-center">
+          <h6>Tomato</h6>
+          <p class="text-muted">₹80</p>
+          <button class="btn btn-cart w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card product-card shadow-sm">
+        <img src="friut.jpg">
+        <div class="card-body text-center">
+          <h6>Furite</h6>
+          <p class="text-muted">₹120</p>
+          <button class="btn btn-cart w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4">
+        <h5 class="text-success">FreshMart</h5>
+        <p>Your trusted online grocery store delivering fresh products.</p>
+      </div>
+
+      <div class="col-md-4">
+        <h6>Quick Links</h6>
+        <ul class="list-unstyled">
+          <li>Home</li>
+          <li>Shop</li>
+          <li>Offers</li>
+          <li>Blogs</li>
+        </ul>
+      </div>
+
+      <div class="col-md-4">
+        <h6>Subscribe</h6>
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Enter email">
+          <button class="btn btn-cart">Subscribe</button>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+    <p class="text-center small">© 2026 FreshMart. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

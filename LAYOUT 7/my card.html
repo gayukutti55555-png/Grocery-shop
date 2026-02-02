@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Cart | FreshMart</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { background:#f6f8f9; }
+    .card-box {
+      background:#fff;
+      border-radius:14px;
+      padding:16px;
+      margin-bottom:15px;
+    }
+    .qty-btn {
+      background:#12b8a6;
+      color:#fff;
+      border:none;
+      width:28px;
+      height:28px;
+      border-radius:6px;
+    }
+    .tip-btn {
+      border:1px solid #12b8a6;
+      border-radius:20px;
+      padding:5px 12px;
+      font-size:14px;
+      color:#12b8a6;
+      background:#fff;
+    }
+    .tip-btn.active {
+      background:#12b8a6;
+      color:#fff;
+    }
+    footer { background:#111; color:#bbb; }
+  </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg bg-light shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-success" href="#">FreshMart</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Vegtable.html">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="setteing.html">Settings</a></li>
+      </ul>
+      <button class="btn btn-success rounded-pill px-4">Login</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= CART ================= -->
+<div class="container my-4" style="max-width:520px;">
+
+  <a href="#" class="text-decoration-none text-muted mb-2 d-inline-block">
+    ← My Cart
+  </a>
+
+  <!-- Delivery -->
+  <div class="card-box">
+    <strong>🚚 Delivery in 15 minutes</strong>
+    <div class="text-muted small">Shipment of 1 item</div>
+  </div>
+
+  <!-- Cart Item -->
+  <div class="card-box d-flex align-items-center gap-3">
+    <img src="https://images.unsplash.com/photo-1582515073490-39981397c445"
+         width="60" class="rounded">
+    <div class="flex-grow-1">
+      <strong>Fresh Organic Spinach</strong>
+      <div class="text-muted">$3.99</div>
+    </div>
+    <div class="d-flex align-items-center gap-2">
+      <button class="qty-btn">-</button>
+      <span>1</span>
+      <button class="qty-btn">+</button>
+    </div>
+  </div>
+
+  <!-- Bill -->
+  <div class="card-box">
+    <h6 class="fw-bold mb-2">Bill details</h6>
+
+    <div class="d-flex justify-content-between small">
+      <span>Item total</span><span>$3.99</span>
+    </div>
+    <div class="d-flex justify-content-between small">
+      <span>Delivery charge</span><span>$3.00</span>
+    </div>
+    <div class="d-flex justify-content-between small">
+      <span>Handling charge</span><span>$1.00</span>
+    </div>
+
+    <hr>
+    <div class="d-flex justify-content-between fw-bold">
+      <span>Grand total</span><span>$13.99</span>
+    </div>
+  </div>
+
+  <!-- Tip -->
+  <div class="card-box">
+    <h6 class="fw-bold mb-2">Tip your delivery partner</h6>
+    <div class="d-flex gap-2 flex-wrap">
+      <button class="tip-btn">$2</button>
+      <button class="tip-btn">$3</button>
+      <button class="tip-btn">$5</button>
+      <button class="tip-btn">Custom</button>
+    </div>
+  </div>
+
+  <!-- Total -->
+  <div class="d-flex justify-content-between align-items-center my-3">
+    <strong>$13.99 TOTAL</strong>
+    <button class="btn btn-success rounded-pill px-4">
+      Proceed →
+    </button>
+  </div>
+
+  <!-- Suggested -->
+  <h6 class="fw-bold mt-4 mb-3">Suggested for you</h6>
+
+  <div class="row g-3">
+    <div class="col-6">
+      <div class="card shadow-sm">
+        <img src="https://images.unsplash.com/photo-1517957754644-749f39edb3f5" class="card-img-top">
+        <div class="card-body text-center">
+          <small>Eggs</small>
+          <button class="btn btn-sm btn-success w-100 mt-1">Add</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6">
+      <div class="card shadow-sm">
+        <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443" class="card-img-top">
+        <div class="card-body text-center">
+          <small>Milk</small>
+          <button class="btn btn-sm btn-success w-100 mt-1">Add</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="pt-4 pb-3 mt-5">
+  <div class="container text-center small">
+    © 2026 FreshMart. All rights reserved.
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
